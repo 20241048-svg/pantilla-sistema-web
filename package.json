@@ -1,0 +1,28 @@
+{
+  "name": "pantilla_sistema_web_acerosalonso",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/css/input.css -o ./public/assets/css/output.css", 
+  "watch:css": "tailwindcss -i ./src/css/input.css -o ./public/assets/css/output.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isai-PC/Pantilla_Sistema_Web_ACEROSALONSO.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/isai-PC/Pantilla_Sistema_Web_ACEROSALONSO/issues"
+  },
+  "homepage": "https://github.com/isai-PC/Pantilla_Sistema_Web_ACEROSALONSO#readme",
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.4"
+  }
+    
+  }
